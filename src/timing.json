@@ -1,0 +1,139 @@
+{
+ "fps": 30,
+ "duration": 130.2,
+ "shots": [
+  {
+   "key": "hari2",
+   "start": 0.15,
+   "end": 0.966,
+   "words": 2,
+   "text": "Hari kedua!"
+  },
+  {
+   "key": "misi",
+   "start": 1.274,
+   "end": 7.896,
+   "words": 20,
+   "text": "Misi kita masih sama, dalam seratus hari, kita akan mengubah pulau tandus yang mati ini menjadi sebuah kehidupan yang nyata!"
+  },
+  {
+   "key": "terima",
+   "start": 8.212,
+   "end": 19.784,
+   "words": 34,
+   "text": "Terima kasih untuk kalian semua yang sudah ikut menentukan langkah awal di pulau ini. Berdasarkan suara terbanyak dari pilihan kemarin, kalian memilih nomor satu... mulai menanam bibit pohon dan rumput di sekitar aliran sungai!"
+  },
+  {
+   "key": "tepat",
+   "start": 20.184,
+   "end": 28.649,
+   "words": 27,
+   "text": "Keputusan yang tepat. Tanpa akar tanaman untuk mengikat tanah, air sungai yang baru saja mengalir kemarin bisa terus mengikis lembah kering ini dan terbuang sia-sia ke laut."
+  },
+  {
+   "key": "masalah",
+   "start": 29.068,
+   "end": 36.063,
+   "words": 19,
+   "text": "Namun masalahnya... tanah di pulau ini sudah terlalu lama mati. Lapisan atasnya keras dan berbatu, jauh dari kata subur!"
+  },
+  {
+   "key": "fajar",
+   "start": 36.424,
+   "end": 40.89,
+   "words": 13,
+   "text": "Karena itu, misi hari kedua dimulai sejak matahari baru saja menyentuh ufuk timur!"
+  },
+  {
+   "key": "cangkul",
+   "start": 41.222,
+   "end": 53.617,
+   "words": 35,
+   "text": "Saya menyusuri tepian sungai yang mulai lembap, mencari titik-titik tanah terbaik. Dengan tangan kosong dan alat seadanya, batu-batu kerikil mulai disingkirkan, dan tanah keras itu dicangkul perlahan agar udara dan air bisa masuk ke dalamnya!"
+  },
+  {
+   "key": "tanam",
+   "start": 53.956,
+   "end": 63.094,
+   "words": 25,
+   "text": "Satu per satu lubang kecil terbentuk di sepanjang garis sungai... lalu benih rumput liar, semak belukar, dan tunas-tunas pohon pertama mulai ditanam dengan penuh hati-hati!"
+  },
+  {
+   "key": "parit",
+   "start": 63.472,
+   "end": 71.389,
+   "words": 20,
+   "text": "Aliran air sungai kemudian diarahkan membentuk parit-parit kecil agar setiap jengkal tanah yang baru ditanami mendapatkan tetesan air secara merata..."
+  },
+  {
+   "key": "senja",
+   "start": 71.69,
+   "end": 80.654,
+   "words": 25,
+   "text": "Menjelang senja, keajaiban kecil itu mulai terlihat! Tanah cokelat yang tadinya gersang kini perlahan berubah menjadi hamparan hijau muda yang segar di sepanjang tepian sungai!"
+  },
+  {
+   "key": "warna",
+   "start": 80.967,
+   "end": 86.388,
+   "words": 9,
+   "text": "Untuk pertama kalinya, pulau mati ini memiliki warna kehidupan!"
+  },
+  {
+   "key": "selesai",
+   "start": 86.658,
+   "end": 89.225,
+   "words": 11,
+   "text": "Misi hari kedua selesai! Pilihan kalian berhasil menghidupkan tanah pulau ini..."
+  },
+  {
+   "key": "aturan",
+   "start": 89.565,
+   "end": 93.166,
+   "words": 11,
+   "text": "Namun, mulai hari ini, saya mengubah aturan main di pulau ini!"
+  },
+  {
+   "key": "kendali",
+   "start": 93.531,
+   "end": 100.6,
+   "words": 23,
+   "text": "Tidak ada lagi pilihan satu atau dua! Mulai detik ini, kalianlah yang memegang kendali penuh atas apa yang akan muncul di pulau ini..."
+  },
+  {
+   "key": "komentar",
+   "start": 100.944,
+   "end": 107.865,
+   "words": 20,
+   "text": "Aturannya sederhana: tulis di kolom komentar benda, tumbuhan, hewan, atau bangunan apa pun yang ingin kalian hadirkan di pulau ini!"
+  },
+  {
+   "key": "respawn",
+   "start": 108.172,
+   "end": 114.128,
+   "words": 18,
+   "text": "Komentar teratas dengan suka terbanyak, akan langsung respawn dan muncul secara nyata di pulau ini pada hari ketiga!"
+  },
+  {
+   "key": "ide",
+   "start": 114.389,
+   "end": 120.924,
+   "words": 16,
+   "text": "Entah itu sekelompok domba, gubuk kayu, pohon buah, atau sesuatu yang tak terduga... semuanya terserah kalian!"
+  },
+  {
+   "key": "tulis",
+   "start": 121.299,
+   "end": 127.39,
+   "words": 17,
+   "text": "Tulis ide terbaik kalian sekarang, dukung komentar favorit kalian, dan kita lihat apa yang akan muncul besok..."
+  },
+  {
+   "key": "sampai",
+   "start": 127.682,
+   "end": 129.453,
+   "words": 5,
+   "text": "Sampai jumpa di hari ketiga!"
+  }
+ ]
+}
