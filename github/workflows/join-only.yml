@@ -1,0 +1,26 @@
+name: Join only
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: ID run render (angka di akhir URL run #2)
+        required: true
+jobs:
+  join:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: ${{ github.event.inputs.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: parts
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: |
+          for i in 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15; do
+            echo "file 'parts/part$i/part$i.mp4'" >> list.txt
+          done
+          ffmpeg -f concat -safe 0 -i list.txt -c copy final.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: final
+          path: final.mp4
